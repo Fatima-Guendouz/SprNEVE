@@ -1,0 +1,39 @@
+body  {
+    margin: 0;
+    font-family: "Poppins", sans-serif ;
+    background : #fdf6f9 ;
+    color: #444;
+    display: flex;
+    justify-content: center;                                                 ;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+ .container{
+    max-width: 500px;
+    padding: 20px;
+ }  
+ h1{
+    font-size: 2.5rem;
+    color: #dfc2b2;
+ }
+ p{
+    margin: 10px 0 20px;
+    font-size: 1.2rem;
+    color: #666;
+ }
+ .timer{
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #A3BFD9;
+ } 
+ .instagram a {
+    text-decoration: none;
+ }
+ .insta-emoji {
+    font-size: 2.5rem;
+    transition: transform 0.2s;
+ }
+ .insta-emoji:hover{
+    transform: scale(1.2);
+ }
